@@ -1,0 +1,27 @@
+{
+  "apiVersion": 3,
+  "name": "beacon/band-planner",
+  "title": "Beacon Band Calculator and Target Planner for IELTS",
+  "category": "widgets",
+  "icon": "calculator",
+  "description": "Help learners calculate a band or plan a target.",
+  "textdomain": "beacon-band-calculator-for-ielts",
+  "attributes": {
+    "target": {
+      "type": "number",
+      "default": 7
+    },
+    "minimum": {
+      "type": "number",
+      "default": 0
+    },
+    "credit": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "ibbp-editor"
+}
